@@ -1,0 +1,258 @@
+[
+  {
+    "pr": 212,
+    "at": "2026-12-24T06:18:32Z",
+    "notes": [
+      {
+        "type": "New",
+        "text": "Leads have their own pipeline on Deals, with a board, a table and a “To contact today” list."
+      }
+    ]
+  },
+  {
+    "pr": 205,
+    "at": "2026-12-24T04:31:41Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Screens you open again appear at once, and colleagues' changes show up by themselves."
+      },
+      {
+        "type": "Improved",
+        "text": "A deal card moves the moment you drop it."
+      }
+    ]
+  },
+  {
+    "pr": 206,
+    "at": "2026-12-24T03:03:45Z",
+    "notes": [
+      {
+        "type": "New",
+        "text": "Five newsletter starters: webinar invitation, event reminder, thank you and recording, podcast episode, and one article."
+      },
+      {
+        "type": "Improved",
+        "text": "Better newsletter starters for event invitations, project showcases and the year in review."
+      }
+    ]
+  },
+  {
+    "pr": 203,
+    "at": "2026-12-24T02:03:37Z",
+    "notes": [
+      {
+        "type": "New",
+        "text": "The CRM can post new website enquiries and won deals in a Teams channel."
+      }
+    ]
+  },
+  {
+    "pr": 204,
+    "at": "2026-12-24T01:25:52Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "Outlook on the web opens the email you wrote, not the inbox."
+      }
+    ]
+  },
+  {
+    "pr": 200,
+    "at": "2026-12-24T00:36:45Z",
+    "notes": [
+      {
+        "type": "New",
+        "text": "Connect your Outlook mailbox and email a contact from the CRM. The email is saved in Activity."
+      }
+    ]
+  },
+  {
+    "pr": 202,
+    "at": "2026-12-23T23:32:22Z",
+    "notes": [
+      {
+        "type": "New",
+        "text": "Create a missing company or contact without leaving the deal window."
+      }
+    ]
+  },
+  {
+    "pr": 199,
+    "at": "2026-12-23T22:19:19Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Reports are easier to read on a phone."
+      }
+    ]
+  },
+  {
+    "pr": 197,
+    "at": "2026-12-23T21:19:43Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Deals open faster."
+      }
+    ]
+  },
+  {
+    "pr": 196,
+    "at": "2026-12-23T19:36:02Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "On phones, iPads and small windows, Back keeps your place and buttons are easier to tap."
+      }
+    ]
+  },
+  {
+    "pr": 194,
+    "at": "2026-12-23T13:08:14Z",
+    "notes": [
+      {
+        "type": "New",
+        "text": "Follow-ups on contacts, companies and deals, with a reminder in the bell when they are due."
+      },
+      {
+        "type": "New",
+        "text": "“Needs attention” on Deals lists open deals with something missing, and you fill it in on the row."
+      },
+      {
+        "type": "New",
+        "text": "The CRM can be installed as an app, with its own icon and window."
+      }
+    ]
+  },
+  {
+    "pr": 190,
+    "at": "2026-12-23T11:33:17Z",
+    "notes": [
+      {
+        "type": "New",
+        "text": "Quick links on contact and company pages for WhatsApp, Google Maps and your calendar."
+      }
+    ]
+  },
+  {
+    "pr": 188,
+    "at": "2026-12-23T10:55:52Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Activity is a short list you can open entry by entry, with tabs for Notes, Emails, Calls and Meetings."
+      }
+    ]
+  },
+  {
+    "pr": 181,
+    "at": "2026-12-23T10:10:10Z",
+    "notes": [
+      {
+        "type": "New",
+        "text": "A notification bell beside Get help shows website enquiries, things given to you, and team news."
+      }
+    ]
+  },
+  {
+    "pr": 186,
+    "at": "2026-12-23T09:42:48Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Edit deal looks like Create deal, and long windows keep Save in view."
+      }
+    ]
+  },
+  {
+    "pr": 185,
+    "at": "2026-12-23T08:57:57Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "The Contacts, Companies and Tickets lists can show more details. Tick them under Columns."
+      }
+    ]
+  },
+  {
+    "pr": 184,
+    "at": "2026-12-23T08:27:20Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "Deleting a record for good no longer removes entries it shares with other records."
+      }
+    ]
+  },
+  {
+    "pr": 183,
+    "at": "2026-12-23T08:22:17Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Long timeline entries open with “Show more”, older ones with “Load older”, and web addresses in them are links."
+      }
+    ]
+  },
+  {
+    "pr": 182,
+    "at": "2026-12-23T06:21:54Z",
+    "notes": [
+      {
+        "type": "New",
+        "text": "Point at a chart, or tap it on a phone, to see the full figures."
+      }
+    ]
+  },
+  {
+    "pr": 180,
+    "at": "2026-12-23T06:18:33Z",
+    "notes": [
+      {
+        "type": "New",
+        "text": "“Add a report” starts from ready-made templates. Pick one, change the words in one sentence, and add it to the dashboard."
+      }
+    ]
+  },
+  {
+    "pr": 179,
+    "at": "2026-12-23T01:47:07Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Chart bars are square and wider."
+      }
+    ]
+  },
+  {
+    "pr": 176,
+    "at": "2026-12-23T01:11:24Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "The Create deal window is shorter. The boxes people fill in first are on one screen, and the rest wait under “More details”."
+      }
+    ]
+  },
+  {
+    "pr": 177,
+    "at": "2026-12-23T01:01:21Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Calmer screens, with softer text, clearer shapes, and charts in orange, black and greys only."
+      }
+    ]
+  },
+  {
+    "pr": 174,
+    "at": "2026-12-22T20:48:33Z",
+    "notes": [
+      {
+        "type": "New",
+        "text": "The whole CRM has a new look."
+      }
+    ]
+  }
+]

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patch notes | Paperspace CRM</title>
+<meta name="description" content="What's new, improved and fixed in the Paperspace CRM.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="icon.png">
+<style>
+@font-face { font-family: "Open Sans"; font-weight: 400; font-display: swap; src: url(fonts/OpenSans-Regular.woff2) format("woff2"); }
+@font-face { font-family: "Open Sans"; font-weight: 700; font-display: swap; src: url(fonts/OpenSans-Bold.woff2) format("woff2"); }
+@font-face { font-family: "Open Sans"; font-weight: 800; font-display: swap; src: url(fonts/OpenSans-ExtraBold.woff2) format("woff2"); }
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #000; font: 400 17px/1.5 "Open Sans", sans-serif; }
+h1, h2, h3, p, ul { margin: 0; padding: 0; }
+
+header { background: #000; color: #fff; padding: 44px 24px; }
+header img { display: block; height: 130px; width: auto; }
+h1 { margin-top: 44px; color: #ff4040; font-size: 44px; font-weight: 800; line-height: 1; text-transform: uppercase; }
+header p { margin-top: 16px; font-size: 20px; line-height: 1.4; }
+
+main { padding: 0 24px 64px; }
+.day { padding: 40px 0; }
+.day + .day { border-top: 1px solid #000; }
+h2 { font-size: 28px; font-weight: 400; line-height: 1.2; }
+.kind { margin-top: 24px; }
+h3 { display: inline-block; padding: 3px 10px; background: #b8b7b0; color: #000; font-size: 14px; font-weight: 700; line-height: 1.4; }
+.New h3 { background: #ff4040; color: #fff; }
+.Improved h3 { background: #000; color: #fff; }
+ul { list-style: none; }
+li { max-width: 62ch; margin-top: 12px; }
+.message { padding-top: 40px; }
+.message a { color: #000; }
+
+@media (min-width: 900px) {
+  body { display: grid; grid-template-columns: minmax(340px, 32%) 1fr; }
+  header { position: sticky; top: 0; height: 100vh; padding: 56px; overflow: auto; }
+  h1 { margin-top: 72px; font-size: 56px; }
+  main { padding: 16px 56px 96px; }
+  .kind { display: grid; grid-template-columns: 128px 1fr; align-items: start; }
+  h3 { justify-self: start; }
+  li:first-child { margin-top: 0; }
+}
+</style>
+</head>
+<body>
+<header>
+  <img src="logo.svg" alt="Paperspace" width="283" height="130">
+  <h1>Patch notes</h1>
+  <p>What changed in the Paperspace CRM, newest first.</p>
+</header>
+<main id="notes" aria-live="polite">
+  <noscript><p class="message">This page needs JavaScript to show the notes.</p></noscript>
+</main>
+<script>
+const main = document.getElementById('notes');
+const el = (tag, cls, text) => Object.assign(document.createElement(tag), { className: cls || '', textContent: text || '' });
+const dayOf = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'Asia/Singapore' });
+
+fetch('notes.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((releases) => {
+  const days = new Map(); // releases arrive newest first, so the days do too
+  for (const { at, notes } of releases) {
+    const day = dayOf.format(new Date(at));
+    days.set(day, [...(days.get(day) || []), ...notes]);
+  }
+  for (const [day, notes] of days) {
+    const section = el('section', 'day');
+    section.append(el('h2', '', day));
+    for (const type of ['New', 'Improved', 'Fixed']) {
+      const lines = notes.filter((n) => n.type === type);
+      if (!lines.length) continue;
+      const kind = el('div', `kind ${type}`), list = el('ul');
+      list.append(...lines.map((n) => el('li', '', n.text)));
+      kind.append(el('h3', '', type), list);
+      section.append(kind);
+    }
+    main.append(section);
+  }
+}).catch(() => {
+  const p = el('p', 'message', "The notes couldn't be loaded. "), again = el('a', '', 'Try again');
+  again.href = '';
+  p.append(again);
+  main.replaceChildren(p);
+});
+</script>
+</body>
+</html>
