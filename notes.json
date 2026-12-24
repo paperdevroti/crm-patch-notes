@@ -1,5 +1,16 @@
 [
   {
+    "pr": 220,
+    "at": "2026-12-24T11:05:03Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Patch notes.",
+        "text": "What changed in the CRM has its own page, updated after each release."
+      }
+    ]
+  },
+  {
     "pr": 212,
     "at": "2026-12-24T06:18:32Z",
     "notes": [
