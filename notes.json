@@ -1,5 +1,16 @@
 [
   {
+    "pr": 219,
+    "at": "2026-12-24T13:17:20Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Meetings from the CRM.",
+        "text": "Save a meeting on a contact, company, deal or lead, and it shows in Activity. Teams links and invitations from your own calendar work as soon as they are switched on."
+      }
+    ]
+  },
+  {
     "pr": 221,
     "at": "2026-12-24T12:28:12Z",
     "notes": [
