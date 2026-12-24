@@ -1,5 +1,19 @@
 [
   {
+    "pr": 221,
+    "at": "2026-12-24T12:28:12Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Right before a newsletter goes out, everyone on the list is checked once more, so people who were just taken off don't get it."
+      },
+      {
+        "type": "Fixed",
+        "text": "A wrong date in \"Schedule for\" is refused, and the newsletter is no longer sent at once."
+      }
+    ]
+  },
+  {
     "pr": 222,
     "at": "2026-12-24T12:01:10Z",
     "notes": [
