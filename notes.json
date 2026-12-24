@@ -1,5 +1,15 @@
 [
   {
+    "pr": 222,
+    "at": "2026-12-24T12:01:10Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "On the Leads board, you can open and close several closed stages without losing the list."
+      }
+    ]
+  },
+  {
     "pr": 220,
     "at": "2026-12-24T11:05:03Z",
     "notes": [
