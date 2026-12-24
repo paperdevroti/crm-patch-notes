@@ -21,28 +21,42 @@ header { background: #000; color: #fff; padding: 44px 24px; }
 header img { display: block; height: 130px; width: auto; }
 h1 { margin-top: 44px; color: #ff4040; font-size: 44px; font-weight: 800; line-height: 1; text-transform: uppercase; }
 header p { margin-top: 16px; font-size: 20px; line-height: 1.4; }
+.month { margin-top: 32px; }
+.month + .month { display: none; } /* phones: only the newest month, so the notes stay near the top */
+.month h2 { font-size: 17px; }
+.month div { display: flex; flex-wrap: wrap; gap: 4px; max-width: 332px; margin-top: 12px; }
+.month a { display: grid; place-items: center; width: 44px; height: 44px; background: #333; color: #fff; font-weight: 700; text-decoration: none; }
+.month a:hover { background: #ff4040; }
+a:focus-visible { outline: 3px solid #ff4040; outline-offset: 2px; }
 
 main { padding: 0 24px 64px; }
-.day { padding: 40px 0; }
+.day { padding: 48px 0; }
 .day + .day { border-top: 1px solid #000; }
-h2 { font-size: 28px; font-weight: 400; line-height: 1.2; }
-.kind { margin-top: 24px; }
+h2 { font-size: 32px; font-weight: 400; line-height: 1.2; }
+.kind { margin-top: 28px; }
 h3 { display: inline-block; padding: 3px 10px; background: #b8b7b0; color: #000; font-size: 14px; font-weight: 700; line-height: 1.4; }
 .New h3 { background: #ff4040; color: #fff; }
 .Improved h3 { background: #000; color: #fff; }
 ul { list-style: none; }
 li { max-width: 62ch; margin-top: 12px; }
+li strong { display: block; font-size: 20px; line-height: 1.35; }
+.New li { margin-top: 20px; }
 .message { padding-top: 40px; }
 .message a { color: #000; }
 
 @media (min-width: 900px) {
   body { display: grid; grid-template-columns: minmax(340px, 32%) 1fr; }
   header { position: sticky; top: 0; height: 100vh; padding: 56px; overflow: auto; }
-  h1 { margin-top: 72px; font-size: 56px; }
+  h1 { margin-top: 56px; font-size: 56px; }
   main { padding: 16px 56px 96px; }
   .kind { display: grid; grid-template-columns: 128px 1fr; align-items: start; }
   h3 { justify-self: start; }
   li:first-child { margin-top: 0; }
+  .month + .month { display: block; }
+}
+@media (min-width: 1200px) {
+  .New ul { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 40px; }
+  .New li { margin-top: 0; }
 }
 </style>
 </head>
@@ -51,12 +65,13 @@ li { max-width: 62ch; margin-top: 12px; }
   <img src="logo.svg" alt="Paperspace" width="283" height="130">
   <h1>Patch notes</h1>
   <p>What changed in the Paperspace CRM, newest first.</p>
+  <nav id="days" aria-label="Days with changes"></nav>
 </header>
-<main id="notes" aria-live="polite">
+<main id="notes">
   <noscript><p class="message">This page needs JavaScript to show the notes.</p></noscript>
 </main>
 <script>
-const main = document.getElementById('notes');
+const main = document.getElementById('notes'), nav = document.getElementById('days');
 const el = (tag, cls, text) => Object.assign(document.createElement(tag), { className: cls || '', textContent: text || '' });
 const dayOf = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'Asia/Singapore' });
 
@@ -66,22 +81,45 @@ fetch('notes.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Er
     const day = dayOf.format(new Date(at));
     days.set(day, [...(days.get(day) || []), ...notes]);
   }
+  let month;
   for (const [day, notes] of days) {
-    const section = el('section', 'day');
+    const section = el('section', 'day'), id = day.replaceAll(' ', '-'), [date, ...rest] = day.split(' ');
+    section.id = id;
     section.append(el('h2', '', day));
+    if (month?.title !== rest.join(' ')) {
+      month = { title: rest.join(' '), links: el('div') };
+      const box = el('div', 'month');
+      box.append(el('h2', '', month.title), month.links);
+      nav.append(box);
+    }
+    const link = el('a', '', date);
+    link.href = `#${id}`;
+    link.ariaLabel = day;
+    month.links.append(link);
     for (const type of ['New', 'Improved', 'Fixed']) {
       const lines = notes.filter((n) => n.type === type);
       if (!lines.length) continue;
       const kind = el('div', `kind ${type}`), list = el('ul');
-      list.append(...lines.map((n) => el('li', '', n.text)));
+      list.append(...lines.map((n) => {
+        const li = el('li', '', n.text);
+        if (n.title) li.prepend(el('strong', '', n.title.replace(/\.$/, '')), ' ');
+        return li;
+      }));
       kind.append(el('h3', '', type), list);
       section.append(kind);
     }
     main.append(section);
   }
+  // A link to one day: jump once the fonts are in, or the text still moves underneath.
+  const linked = document.getElementById(location.hash.slice(1));
+  if (linked) {
+    linked.scrollIntoView();
+    document.fonts.ready.then(() => linked.scrollIntoView());
+  }
 }).catch(() => {
   const p = el('p', 'message', "The notes couldn't be loaded. "), again = el('a', '', 'Try again');
   again.href = '';
+  p.role = 'alert';
   p.append(again);
   main.replaceChildren(p);
 });

@@ -5,7 +5,8 @@
     "notes": [
       {
         "type": "New",
-        "text": "Leads have their own pipeline on Deals, with a board, a table and a “To contact today” list."
+        "title": "Leads Pipeline.",
+        "text": "Leads have their own board and table on Deals, and a “To contact today” list."
       }
     ]
   },
@@ -15,7 +16,7 @@
     "notes": [
       {
         "type": "Improved",
-        "text": "Screens you open again appear at once, and colleagues' changes show up by themselves."
+        "text": "Screens you open again appear at once, and colleagues’ changes show up by themselves."
       },
       {
         "type": "Improved",
@@ -29,7 +30,8 @@
     "notes": [
       {
         "type": "New",
-        "text": "Five newsletter starters: webinar invitation, event reminder, thank you and recording, podcast episode, and one article."
+        "title": "Newsletter starters.",
+        "text": "Five more to start from: webinar invitation, event reminder, thank you and recording, podcast episode, and one article."
       },
       {
         "type": "Improved",
@@ -43,7 +45,8 @@
     "notes": [
       {
         "type": "New",
-        "text": "The CRM can post new website enquiries and won deals in a Teams channel."
+        "title": "Teams alerts.",
+        "text": "New website enquiries and won deals can be posted in a Teams channel."
       }
     ]
   },
@@ -53,7 +56,7 @@
     "notes": [
       {
         "type": "Fixed",
-        "text": "Outlook on the web opens the email you wrote, not the inbox."
+        "text": "“Outlook on the web” opens the email you wrote, not the inbox."
       }
     ]
   },
@@ -63,7 +66,8 @@
     "notes": [
       {
         "type": "New",
-        "text": "Connect your Outlook mailbox and email a contact from the CRM. The email is saved in Activity."
+        "title": "Email from the CRM.",
+        "text": "Connect your Outlook mailbox and write to a contact. The email is saved in Activity."
       }
     ]
   },
@@ -73,7 +77,8 @@
     "notes": [
       {
         "type": "New",
-        "text": "Create a missing company or contact without leaving the deal window."
+        "title": "Create as you go.",
+        "text": "Add a missing company or contact without leaving the deal window."
       }
     ]
   },
@@ -113,15 +118,18 @@
     "notes": [
       {
         "type": "New",
-        "text": "Follow-ups on contacts, companies and deals, with a reminder in the bell when they are due."
+        "title": "Follow-ups.",
+        "text": "Plan something to do on a contact, company or deal, and the bell reminds you when it’s due."
       },
       {
         "type": "New",
-        "text": "“Needs attention” on Deals lists open deals with something missing, and you fill it in on the row."
+        "title": "Needs attention.",
+        "text": "A list on Deals of open deals with something missing, which you fill in right there."
       },
       {
         "type": "New",
-        "text": "The CRM can be installed as an app, with its own icon and window."
+        "title": "The CRM as an app.",
+        "text": "Install it on your phone or computer, with its own icon and window."
       }
     ]
   },
@@ -131,7 +139,8 @@
     "notes": [
       {
         "type": "New",
-        "text": "Quick links on contact and company pages for WhatsApp, Google Maps and your calendar."
+        "title": "Quick links.",
+        "text": "Open WhatsApp, Google Maps or your calendar from a contact or company page."
       }
     ]
   },
@@ -141,7 +150,7 @@
     "notes": [
       {
         "type": "Improved",
-        "text": "Activity is a short list you can open entry by entry, with tabs for Notes, Emails, Calls and Meetings."
+        "text": "Activity is a short list you open entry by entry, with tabs for Notes, Emails, Calls and Meetings."
       }
     ]
   },
@@ -151,7 +160,8 @@
     "notes": [
       {
         "type": "New",
-        "text": "A notification bell beside Get help shows website enquiries, things given to you, and team news."
+        "title": "Notification bell.",
+        "text": "Website enquiries, things given to you, and team news, beside Get help."
       }
     ]
   },
@@ -201,7 +211,8 @@
     "notes": [
       {
         "type": "New",
-        "text": "Point at a chart, or tap it on a phone, to see the full figures."
+        "title": "Full figures on charts.",
+        "text": "Point at a chart, or tap it on a phone, to see the exact numbers."
       }
     ]
   },
@@ -211,7 +222,8 @@
     "notes": [
       {
         "type": "New",
-        "text": "“Add a report” starts from ready-made templates. Pick one, change the words in one sentence, and add it to the dashboard."
+        "title": "Report templates.",
+        "text": "Pick a ready-made report, change the words in one sentence, and add it to the dashboard."
       }
     ]
   },
@@ -251,7 +263,597 @@
     "notes": [
       {
         "type": "New",
-        "text": "The whole CRM has a new look."
+        "title": "New look.",
+        "text": "A fresh design across the whole CRM."
+      }
+    ]
+  },
+  {
+    "pr": 159,
+    "at": "2026-12-22T03:50:17Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Choose a newsletter photo from the picture itself."
+      }
+    ]
+  },
+  {
+    "pr": 158,
+    "at": "2026-12-22T03:50:04Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "Table reports show each deal in its own currency."
+      }
+    ]
+  },
+  {
+    "pr": 156,
+    "at": "2026-12-22T03:49:26Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "Reports no longer show 0 when there is nothing to average."
+      }
+    ]
+  },
+  {
+    "pr": 154,
+    "at": "2026-12-22T03:49:13Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Dashboard charts and number tiles are clearer."
+      }
+    ]
+  },
+  {
+    "pr": 152,
+    "at": "2026-12-21T23:31:46Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Website forms say what’s missing right under the box."
+      }
+    ]
+  },
+  {
+    "pr": 151,
+    "at": "2026-12-21T23:31:33Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Settings has a clear list of sections, and search results are grouped."
+      }
+    ]
+  },
+  {
+    "pr": 150,
+    "at": "2026-12-21T23:31:21Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Deal screens and record pages are calmer, with empty details folded away."
+      }
+    ]
+  },
+  {
+    "pr": 149,
+    "at": "2026-12-21T23:31:07Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "The newsletter editor shows a block’s settings as soon as you click it."
+      }
+    ]
+  },
+  {
+    "pr": 148,
+    "at": "2026-12-21T18:31:28Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "Pressing a button twice by accident acts once."
+      }
+    ]
+  },
+  {
+    "pr": 142,
+    "at": "2026-12-21T15:31:46Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "The CRM is easier to use with a keyboard or a screen reader."
+      }
+    ]
+  },
+  {
+    "pr": 141,
+    "at": "2026-12-21T14:22:46Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Coming back to the CRM is faster."
+      }
+    ]
+  },
+  {
+    "pr": 140,
+    "at": "2026-12-21T13:08:23Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "On lists, actions on ticked records only touch the rows you can see."
+      }
+    ]
+  },
+  {
+    "pr": 137,
+    "at": "2026-12-21T12:29:56Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "Switching between Board, Table and Forecast no longer blanks the page."
+      }
+    ]
+  },
+  {
+    "pr": 134,
+    "at": "2026-12-21T10:01:39Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "Calendars and dropdown lists fit in small windows, and close when you click outside them."
+      }
+    ]
+  },
+  {
+    "pr": 132,
+    "at": "2026-12-18T02:20:37Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Trends on number tiles.",
+        "text": "See the last eight quarters and the change so far this quarter."
+      }
+    ]
+  },
+  {
+    "pr": 130,
+    "at": "2026-12-18T02:14:58Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Our own date picker.",
+        "text": "Dates and choices open in lists made for the CRM."
+      }
+    ]
+  },
+  {
+    "pr": 128,
+    "at": "2026-12-18T02:09:26Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Menus, windows and tabs move smoothly."
+      }
+    ]
+  },
+  {
+    "pr": 125,
+    "at": "2026-12-18T02:01:31Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "All charts share one style."
+      }
+    ]
+  },
+  {
+    "pr": 122,
+    "at": "2026-12-17T03:18:33Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "Dozens of small faults in look and behaviour across the CRM."
+      }
+    ]
+  },
+  {
+    "pr": 118,
+    "at": "2026-12-16T06:47:27Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "Reports show deals without a status as “Not set”."
+      }
+    ]
+  },
+  {
+    "pr": 115,
+    "at": "2026-12-16T06:38:06Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "The Deals board and table show every deal, not only the first thousand."
+      }
+    ]
+  },
+  {
+    "pr": 113,
+    "at": "2026-12-16T06:36:50Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "The Paperspace logo in newsletters stays visible in dark mode."
+      }
+    ]
+  },
+  {
+    "pr": 112,
+    "at": "2026-12-16T02:48:16Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "Column charts stay upright, however long the names are."
+      }
+    ]
+  },
+  {
+    "pr": 106,
+    "at": "2026-12-15T16:43:14Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "Win chance shows 100% on won deals and 0% on lost ones."
+      }
+    ]
+  },
+  {
+    "pr": 70,
+    "at": "2026-12-15T12:35:12Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Newsletters.",
+        "text": "Build an email from blocks and see how it looks on a computer and a phone."
+      }
+    ]
+  },
+  {
+    "pr": 89,
+    "at": "2026-12-15T12:35:12Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Deals as a table.",
+        "text": "Group deals by stage, owner or status, and note the next step of each."
+      },
+      {
+        "type": "New",
+        "title": "Forecast.",
+        "text": "A tab on Deals with a target for each quarter."
+      }
+    ]
+  },
+  {
+    "pr": 104,
+    "at": "2026-12-15T12:35:10Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "The Paperspace look.",
+        "text": "Our colours and typeface on every screen."
+      }
+    ]
+  },
+  {
+    "pr": 102,
+    "at": "2026-12-12T18:28:33Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "iPhones no longer zoom in when you type in a box."
+      }
+    ]
+  },
+  {
+    "pr": 99,
+    "at": "2026-12-12T17:29:07Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "Half-written notes and open forms are no longer lost by accident."
+      }
+    ]
+  },
+  {
+    "pr": 98,
+    "at": "2026-12-12T17:26:29Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "Imports read Excel files correctly, accents included, however long the file."
+      }
+    ]
+  },
+  {
+    "pr": 96,
+    "at": "2026-12-12T17:25:03Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Export on Deals includes every matching deal and its currency."
+      }
+    ]
+  },
+  {
+    "pr": 95,
+    "at": "2026-12-10T14:54:12Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Automatic lists can use “or” groups, and rules about companies, deals, website forms and last contact."
+      }
+    ]
+  },
+  {
+    "pr": 94,
+    "at": "2026-12-10T14:52:49Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "A deleted contact list can be restored for 90 days."
+      }
+    ]
+  },
+  {
+    "pr": 91,
+    "at": "2026-12-10T05:59:34Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "A new deal goes into the quarter of its close date."
+      }
+    ]
+  },
+  {
+    "pr": 90,
+    "at": "2026-12-10T05:58:25Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Search finds people however you type them: any word order, accents, or phone numbers with or without spaces."
+      }
+    ]
+  },
+  {
+    "pr": 86,
+    "at": "2026-12-10T05:54:35Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Site visits.",
+        "text": "Log a visit with its purpose, address, attendees, notes and photos."
+      }
+    ]
+  },
+  {
+    "pr": 83,
+    "at": "2026-12-10T05:51:06Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Search also looks at site addresses and other custom details."
+      }
+    ]
+  },
+  {
+    "pr": 82,
+    "at": "2026-12-10T05:50:01Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Everyone in the team can create and edit website forms."
+      }
+    ]
+  },
+  {
+    "pr": 66,
+    "at": "2026-12-04T22:13:47Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Exchange rates.",
+        "text": "Set them in Settings, and totals show in one main currency."
+      }
+    ]
+  },
+  {
+    "pr": 65,
+    "at": "2026-12-04T22:11:35Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Everyone on a project.",
+        "text": "A deal can have several contacts and companies, each with a role such as Client or Architect."
+      }
+    ]
+  },
+  {
+    "pr": 64,
+    "at": "2026-12-04T22:09:26Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Files can be up to 250 MB each."
+      }
+    ]
+  },
+  {
+    "pr": 63,
+    "at": "2026-12-04T22:07:40Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Why we won or lost.",
+        "text": "The CRM asks for the reason when a deal closes, and reports can use it."
+      }
+    ]
+  },
+  {
+    "pr": 62,
+    "at": "2026-12-04T22:03:09Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Merge duplicates.",
+        "text": "Join two contacts or two companies into one, with everything moved to the one you keep."
+      }
+    ]
+  },
+  {
+    "pr": 61,
+    "at": "2026-12-04T22:01:38Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "The recycle bin keeps records for 90 days, can be searched, and restores many at once."
+      }
+    ]
+  },
+  {
+    "pr": 53,
+    "at": "2026-12-04T21:50:02Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "Totals no longer add different currencies together."
+      }
+    ]
+  },
+  {
+    "pr": 39,
+    "at": "2026-12-02T12:37:30Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Two people, one record.",
+        "text": "The CRM warns you when a colleague changed a record while you were editing it."
+      }
+    ]
+  },
+  {
+    "pr": 38,
+    "at": "2026-12-02T12:35:53Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "You’re told when a contact’s email is already in the CRM."
+      }
+    ]
+  },
+  {
+    "pr": 37,
+    "at": "2026-12-02T12:34:56Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Your own columns.",
+        "text": "Show, filter and sort the Contacts list by custom properties."
+      }
+    ]
+  },
+  {
+    "pr": 36,
+    "at": "2026-12-02T12:34:12Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Recycle bin.",
+        "text": "Deleted contacts, companies and deals can be restored."
+      }
+    ]
+  },
+  {
+    "pr": 33,
+    "at": "2026-12-02T12:31:39Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "List history.",
+        "text": "Every contact list shows who changed it last, and what changed."
+      }
+    ]
+  },
+  {
+    "pr": 24,
+    "at": "2026-12-02T10:12:07Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "The Deals board, the Companies list and reports by last activity are faster."
+      }
+    ]
+  },
+  {
+    "pr": 21,
+    "at": "2026-12-02T01:31:53Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Deals can be moved between stages on phones and tablets."
+      }
+    ]
+  },
+  {
+    "pr": 18,
+    "at": "2026-12-02T01:29:50Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "Importing a file again keeps the stage and owner of records you already have."
+      }
+    ]
+  },
+  {
+    "pr": 12,
+    "at": "2026-12-01T09:49:22Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Filters find any contact or company by name, not just the first 500."
+      }
+    ]
+  },
+  {
+    "pr": 11,
+    "at": "2026-12-01T09:36:55Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Buttons on phones are big enough to tap, and pages say when they’re loading."
+      }
+    ]
+  },
+  {
+    "pr": 8,
+    "at": "2026-12-01T09:35:35Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "“Today” and “This month” follow the team’s own time zone."
+      }
+    ]
+  },
+  {
+    "pr": 9,
+    "at": "2026-12-01T09:34:54Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "On forms, find a contact or company by typing the name instead of scrolling a long list."
       }
     ]
   }
