@@ -1,5 +1,36 @@
 [
   {
+    "pr": 223,
+    "at": "2026-12-24T15:48:43Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Upcoming meetings.",
+        "text": "Contacts, companies, deals and leads show the meetings still to come, with Join, Change and Cancel on each."
+      },
+      {
+        "type": "Improved",
+        "text": "The Meeting window has two clear choices: plan and invite, or log a past meeting."
+      },
+      {
+        "type": "Improved",
+        "text": "If a meeting is already planned, the window says so and lets you change it instead."
+      },
+      {
+        "type": "Improved",
+        "text": "Find people to invite with one search box, and see exactly who gets the invitation."
+      },
+      {
+        "type": "Fixed",
+        "text": "A meeting time that has passed no longer looks as if invitations went out."
+      },
+      {
+        "type": "Fixed",
+        "text": "Meeting times show in your own time zone everywhere on the record."
+      }
+    ]
+  },
+  {
     "pr": 219,
     "at": "2026-12-24T13:17:20Z",
     "notes": [
