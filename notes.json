@@ -18,6 +18,20 @@
     ]
   },
   {
+    "pr": 226,
+    "at": "2026-12-25T23:10:47Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Contact, company, deal and lead pages open faster, and so does the Meeting window."
+      },
+      {
+        "type": "Improved",
+        "text": "The CRM feels quicker on phones, most of all on Deals and dashboards."
+      }
+    ]
+  },
+  {
     "pr": 232,
     "at": "2026-12-25T23:10:46Z",
     "notes": [
