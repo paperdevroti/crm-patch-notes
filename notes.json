@@ -18,6 +18,44 @@
     ]
   },
   {
+    "pr": 232,
+    "at": "2026-12-25T23:10:46Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "A calmer, clearer look.",
+        "text": "Every page has been redrawn so it is easier to read, on computers, iPads and phones."
+      },
+      {
+        "type": "New",
+        "title": "Menu on the left.",
+        "text": "On computers the menu is now on the left. You can fold it to get more room."
+      },
+      {
+        "type": "New",
+        "title": "Today.",
+        "text": "The CRM opens on a page with your tasks for today and your open deals."
+      },
+      {
+        "type": "New",
+        "title": "Tasks.",
+        "text": "All tasks in one list, yours or everyone's. Follow-ups are now called tasks."
+      },
+      {
+        "type": "Improved",
+        "text": "The top of a deal, contact or company page shows the last contact and the next task."
+      },
+      {
+        "type": "Improved",
+        "text": "When you mark a deal as won or lost, its close date is set to that day. You can choose another day in the same window."
+      },
+      {
+        "type": "Improved",
+        "text": "Contacts starts with fewer columns. Type and Marketing are under Columns."
+      }
+    ]
+  },
+  {
     "pr": 223,
     "at": "2026-12-24T15:48:43Z",
     "notes": [
