@@ -1,5 +1,23 @@
 [
   {
+    "pr": 228,
+    "at": "2026-12-25T23:10:47Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "Contact, company, deal and lead pages open faster, and so does the Meeting window."
+      },
+      {
+        "type": "Improved",
+        "text": "The CRM feels quicker on phones, most of all on Deals and dashboards."
+      },
+      {
+        "type": "Improved",
+        "text": "When you mark a deal as won or lost, its close date is now set to that day, and you can choose another day in the same window."
+      }
+    ]
+  },
+  {
     "pr": 223,
     "at": "2026-12-24T15:48:43Z",
     "notes": [
