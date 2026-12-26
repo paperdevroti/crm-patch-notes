@@ -1,5 +1,21 @@
 [
   {
+    "pr": 237,
+    "at": "2026-12-26T12:12:49Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Calendar.",
+        "text": "See your tasks, meetings, site visits and close dates by day, for a month or a week, only yours or everyone's."
+      },
+      {
+        "type": "New",
+        "title": "Plan from a day.",
+        "text": "Click an empty day in the calendar to add a task or plan a meeting on it."
+      }
+    ]
+  },
+  {
     "pr": 236,
     "at": "2026-12-26T01:47:47Z",
     "notes": [
