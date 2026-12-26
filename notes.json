@@ -1,5 +1,25 @@
 [
   {
+    "pr": 234,
+    "at": "2026-12-26T01:40:56Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "See what you are choosing.",
+        "text": "When you add a task, every result now says if it is a contact, company, deal or lead."
+      },
+      {
+        "type": "New",
+        "title": "Tasks in your Outlook calendar.",
+        "text": "With Outlook connected, the menu beside a task adds it to your own calendar as an all-day entry."
+      },
+      {
+        "type": "Improved",
+        "text": "The search, the bell and the activity list also show what kind of record something is."
+      }
+    ]
+  },
+  {
     "pr": 235,
     "at": "2026-12-26T01:15:12Z",
     "notes": [
