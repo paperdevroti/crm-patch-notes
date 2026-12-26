@@ -1,5 +1,36 @@
 [
   {
+    "pr": 233,
+    "at": "2026-12-26T01:08:58Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Search and notifications on top.",
+        "text": "On a computer the search box and the bell now have their own bar over every page."
+      },
+      {
+        "type": "Improved",
+        "text": "The menu folds and opens smoothly, and its icons stay in place."
+      },
+      {
+        "type": "Improved",
+        "text": "The row under your mouse is highlighted a little wider, with round ends."
+      },
+      {
+        "type": "Improved",
+        "text": "Tabs, menus with ticks, column headings and activity entries now react when you point at them."
+      },
+      {
+        "type": "Fixed",
+        "text": "On phones, rows no longer stay grey after a tap."
+      },
+      {
+        "type": "Fixed",
+        "text": "A deal card no longer keeps its outline after you close the side panel."
+      }
+    ]
+  },
+  {
     "pr": 232,
     "at": "2026-12-25T23:10:46Z",
     "notes": [
