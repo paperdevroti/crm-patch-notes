@@ -1,5 +1,31 @@
 [
   {
+    "pr": 238,
+    "at": "2026-12-26T14:07:22Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "On an empty month or week, the Calendar says so inside the grid, and the days stay where they are."
+      },
+      {
+        "type": "Fixed",
+        "text": "Calendar boxes close smoothly, and pressing the same entry again closes its box."
+      },
+      {
+        "type": "Fixed",
+        "text": "Undo on a task no longer makes the list jump."
+      },
+      {
+        "type": "Fixed",
+        "text": "Changing a stage, a status or a win chance no longer makes parts of the page blink."
+      },
+      {
+        "type": "Fixed",
+        "text": "Quick presses on Mine, Everyone, Month and Week in the Calendar all count."
+      }
+    ]
+  },
+  {
     "pr": 237,
     "at": "2026-12-26T12:12:49Z",
     "notes": [
