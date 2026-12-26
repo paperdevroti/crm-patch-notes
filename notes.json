@@ -1,5 +1,16 @@
 [
   {
+    "pr": 242,
+    "beta": "1.1.0",
+    "at": "2026-12-26T20:14:53Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "The account menu shows which beta version you are using. The number goes up with every update and matches the one on the patch notes page."
+      }
+    ]
+  },
+  {
     "pr": 239,
     "at": "2026-12-26T15:03:09Z",
     "notes": [
