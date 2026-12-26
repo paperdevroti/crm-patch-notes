@@ -1,5 +1,21 @@
 [
   {
+    "pr": 236,
+    "at": "2026-12-26T01:47:47Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Profile photos.",
+        "text": "Add your photo under Account, and your colleagues see it beside your name on deals, leads and tasks."
+      },
+      {
+        "type": "New",
+        "title": "Your Microsoft photo.",
+        "text": "If you use the CRM with your Microsoft account, your photo from there appears by itself. You can change or remove it."
+      }
+    ]
+  },
+  {
     "pr": 234,
     "at": "2026-12-26T01:40:56Z",
     "notes": [
