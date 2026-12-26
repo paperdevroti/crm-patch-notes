@@ -1,5 +1,26 @@
 [
   {
+    "pr": 240,
+    "at": "2026-12-26T14:50:01Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Leads in the bell.",
+        "text": "When a teammate gives you a lead, the bell tells you. Several at once are one line with the number."
+      },
+      {
+        "type": "New",
+        "title": "Tasks in the bell right away.",
+        "text": "When a teammate gives you a task, you hear about it at once, and again on its day."
+      },
+      {
+        "type": "New",
+        "title": "Help tickets in the bell.",
+        "text": "The people who look after help tickets see a new one in the bell, with its subject and who sent it."
+      }
+    ]
+  },
+  {
     "pr": 238,
     "at": "2026-12-26T14:07:22Z",
     "notes": [
