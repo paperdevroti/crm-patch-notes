@@ -1,5 +1,15 @@
 [
   {
+    "pr": 239,
+    "at": "2026-12-26T15:03:09Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "After you change a record, its page now always shows the newest details, such as the right contact and number to call, also on a slow connection."
+      }
+    ]
+  },
+  {
     "pr": 240,
     "at": "2026-12-26T14:50:01Z",
     "notes": [
