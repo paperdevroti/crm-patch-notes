@@ -1,5 +1,22 @@
 [
   {
+    "pr": 241,
+    "beta": "1.2.0",
+    "at": "2026-12-26T20:39:49Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Ring chart.",
+        "text": "Reports can now be shown as a ring, with the total in the middle and each part's figure and percentage beside it."
+      },
+      {
+        "type": "New",
+        "title": "Four ready-made ring reports.",
+        "text": "Find them under Shares when you add a report: Won by country, Open pipeline split, Won, open and lost, and Contacts by type."
+      }
+    ]
+  },
+  {
     "pr": 242,
     "beta": "1.1.0",
     "at": "2026-12-26T20:14:53Z",
