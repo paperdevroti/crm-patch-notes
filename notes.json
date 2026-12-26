@@ -1,5 +1,21 @@
 [
   {
+    "pr": 235,
+    "at": "2026-12-26T01:15:12Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "More on your Today page.",
+        "text": "Create a contact, a deal or a task from there, and see which deals need attention."
+      },
+      {
+        "type": "New",
+        "title": "Closing next.",
+        "text": "Without open deals of your own, Today shows the deals that close soonest."
+      }
+    ]
+  },
+  {
     "pr": 233,
     "at": "2026-12-26T01:08:58Z",
     "notes": [
