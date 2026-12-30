@@ -1,5 +1,16 @@
 [
   {
+    "pr": 245,
+    "beta": "1.2.2",
+    "at": "2026-12-30T15:19:27Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "A date that can't be read is no longer swapped for the old one. The box keeps what you typed, says what is wrong, and nothing is saved until the date is right."
+      }
+    ]
+  },
+  {
     "pr": 243,
     "beta": "1.2.1",
     "at": "2026-12-26T20:51:15Z",
