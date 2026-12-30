@@ -34,6 +34,7 @@ main { padding: 0 24px 64px; }
 .day + .day { border-top: 1px solid #000; }
 h2 { font-size: 32px; font-weight: 400; line-height: 1.2; }
 .beta { margin-top: 4px; }
+.note { max-width: 62ch; margin-top: 16px; }
 .kind { margin-top: 28px; }
 h3 { display: inline-block; padding: 3px 10px; background: #b8b7b0; color: #000; font-size: 14px; font-weight: 700; line-height: 1.4; }
 .New h3 { background: #ff4040; color: #fff; }
@@ -78,19 +79,21 @@ const dayOf = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'A
 
 fetch('notes.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((releases) => {
   const days = new Map(); // releases arrive newest first, so the days do too
-  for (const { at, beta, notes } of releases) {
+  for (const { at, beta, note, notes } of releases) { // note: a day without a release, in one sentence
     const day = dayOf.format(new Date(at)), one = days.get(day) || { betas: [], notes: [] };
     if (beta) one.betas.push(beta);
+    if (note) one.note = note;
     one.notes.push(...notes);
     days.set(day, one);
   }
   let month;
-  for (const [day, { betas, notes }] of days) {
+  for (const [day, { betas, note, notes }] of days) {
     const section = el('section', 'day'), id = day.replaceAll(' ', '-'), [date, ...rest] = day.split(' ');
     section.id = id;
     section.append(el('h2', '', day));
     betas.sort((a, b) => a.localeCompare(b, 'en', { numeric: true })); // 1.10.0 comes after 1.9.0
     if (betas.length) section.append(el('p', 'beta', `Beta ${betas.length > 1 ? `${betas[0]} to ` : ''}${betas.at(-1)}`));
+    if (note) section.append(el('p', 'note', note));
     if (month?.title !== rest.join(' ')) {
       month = { title: rest.join(' '), links: el('div') };
       const box = el('div', 'month');
