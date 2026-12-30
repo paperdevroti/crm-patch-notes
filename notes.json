@@ -1,5 +1,28 @@
 [
   {
+    "pr": 247,
+    "beta": "1.2.4",
+    "at": "2026-12-30T18:13:28Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "A lost deal that is won later now gets the day it is won as its close date. You can change it in the same window."
+      },
+      {
+        "type": "Improved",
+        "text": "The deal import now tells you which won, lost, declined or missed deals came in without a close date."
+      },
+      {
+        "type": "Improved",
+        "text": "The text in the boxes of website forms is a little bigger, so it is easier to read on phones."
+      },
+      {
+        "type": "Fixed",
+        "text": "On tablets, the \"Deal amount by stage\" chart shows the name of every stage."
+      }
+    ]
+  },
+  {
     "pr": 246,
     "beta": "1.2.3",
     "at": "2026-12-30T16:02:25Z",
