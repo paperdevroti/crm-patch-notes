@@ -1,5 +1,27 @@
 [
   {
+    "pr": 254,
+    "beta": "1.3.0",
+    "at": "2026-12-31T02:49:37Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Recently opened.",
+        "text": "Click into the empty search box to see the last deals, leads, contacts and companies you opened, and go back to one with a click."
+      },
+      {
+        "type": "New",
+        "title": "Targets in reports.",
+        "text": "Add a report now has \"Won against target\", which shows each quarter beside its target, and \"Target this quarter\", which shows what is won so far and what is left."
+      },
+      {
+        "type": "New",
+        "title": "Add a task to several records at once.",
+        "text": "Tick contacts, companies or deals, press Add task, and each one gets the same task. You can undo it right after."
+      }
+    ]
+  },
+  {
     "pr": 247,
     "beta": "1.2.4",
     "at": "2026-12-30T18:13:28Z",
