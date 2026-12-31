@@ -1,5 +1,40 @@
 [
   {
+    "pr": 259,
+    "beta": "1.4.3",
+    "at": "2026-12-31T16:49:22Z",
+    "notes": [
+      {
+        "type": "Fixed",
+        "text": "Back closes the open window, menu or notifications first and keeps you on the page."
+      },
+      {
+        "type": "Fixed",
+        "text": "Text you typed gets lost less often when a save can't go through."
+      },
+      {
+        "type": "Fixed",
+        "text": "Messages with Undo no longer cover the buttons of an open window on phones."
+      },
+      {
+        "type": "Fixed",
+        "text": "Save anyway works on older iPhones."
+      },
+      {
+        "type": "Fixed",
+        "text": "More filters on Contacts and Tickets can be read on tablets."
+      },
+      {
+        "type": "Fixed",
+        "text": "The page behind an open window stays where it was."
+      },
+      {
+        "type": "Fixed",
+        "text": "Move up and Move down in Settings no longer overlap on tablets."
+      }
+    ]
+  },
+  {
     "pr": 258,
     "beta": "1.4.2",
     "at": "2026-12-31T09:03:30Z",
