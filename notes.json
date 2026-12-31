@@ -1,5 +1,40 @@
 [
   {
+    "pr": 256,
+    "beta": "1.4.0",
+    "at": "2026-12-31T03:55:57Z",
+    "notes": [
+      {
+        "type": "New",
+        "title": "Change history.",
+        "text": "Open a contact, company, deal or lead and choose Changes under Activity to see who changed what, and when."
+      },
+      {
+        "type": "New",
+        "title": "Change log.",
+        "text": "A new page in Settings lists imports, deletions and changes to many records at once, for the people who manage the CRM."
+      },
+      {
+        "type": "New",
+        "title": "Tasks on their own.",
+        "text": "A task no longer needs a deal, a lead, a contact or a company. Leave \"Belongs to\" empty and it shows as \"No record\" on the Tasks page."
+      },
+      {
+        "type": "New",
+        "title": "Project handover.",
+        "text": "When you win a deal, a standard list of tasks can be added to it in the same window, each with a day and a person. The deal page shows how many are done. It stays hidden until your own list is filled in under Settings and switched on."
+      },
+      {
+        "type": "Fixed",
+        "text": "a meeting that runs over several days now shows in the calendar on each of its days, also in the next week."
+      },
+      {
+        "type": "Fixed",
+        "text": "the day you choose in the calendar stays when you switch between planning a meeting and logging a past one."
+      }
+    ]
+  },
+  {
     "pr": 254,
     "beta": "1.3.0",
     "at": "2026-12-31T02:49:37Z",
