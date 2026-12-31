@@ -6,7 +6,7 @@
     "notes": [
       {
         "type": "Fixed",
-        "text": "in the calendar's week view, a meeting that runs over several days keeps its title in view."
+        "text": "In the calendar's week view, a meeting that runs over several days keeps its title in view."
       }
     ]
   },
@@ -37,11 +37,11 @@
       },
       {
         "type": "Fixed",
-        "text": "a meeting that runs over several days now shows in the calendar on each of its days, also in the next week."
+        "text": "A meeting that runs over several days now shows in the calendar on each of its days, also in the next week."
       },
       {
         "type": "Fixed",
-        "text": "the day you choose in the calendar stays when you switch between planning a meeting and logging a past one."
+        "text": "The day you choose in the calendar stays when you switch between planning a meeting and logging a past one."
       }
     ]
   },
