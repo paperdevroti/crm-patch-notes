@@ -1,5 +1,20 @@
 [
   {
+    "pr": 258,
+    "beta": "1.4.2",
+    "at": "2026-12-31T09:03:30Z",
+    "notes": [
+      {
+        "type": "Improved",
+        "text": "On a deal, lead, contact or company, the details are now on the left, and notes, tasks and activity on the right."
+      },
+      {
+        "type": "Improved",
+        "text": "The buttons on these pages moved up beside the name, so you see more without scrolling."
+      }
+    ]
+  },
+  {
     "pr": 257,
     "beta": "1.4.1",
     "at": "2026-12-31T04:55:04Z",
